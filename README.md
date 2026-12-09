@@ -3,7 +3,7 @@
 7+ years building enterprise ETL modernizations, cloud data lakehouses, and Model Context Protocol (MCP) & LLM agent systems behind human review gates.
 
 
-<a href="https://sriomkar.com"><img src="https://img.shields.io/badge/Portfolio-0891B2?style=flat" height="16" alt="Portfolio" /></a> <a href="https://www.linkedin.com/in/sri-omkar-58r4r4r8"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat" height="16" alt="LinkedIn" /></a> <a href="mailto:sri.omkar.d@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat" height="16" alt="Email" /></a>
+<a href="https://sriomkar.com"><img src="https://img.shields.io/badge/Portfolio-0891B2?style=flat" height="28" alt="Portfolio:sriomkar.com" /></a> <a href="https://www.linkedin.com/in/sri-omkar-58r4r4r8"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat" height="28" alt="LinkedIn" /></a> <a href="mailto:sri.omkar.d@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat" height="28" alt="Email:sri.omkar.d@gmail.com" /></a>
 
 ---
 
