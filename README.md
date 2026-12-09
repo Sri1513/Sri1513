@@ -7,18 +7,6 @@
 
 ---
 
-### 💼 Where I Work & Career Highlights
-
-| Role | Company / Client | Tenure | Production Impact |
-| --- | --- | --- | --- |
-| **Data Engineer** *(Current)* | **Optum** *(Florida, USA)* | **Oct 2025 – Present** | Migrating **30+ legacy ETL workflows** (12 SSIS, 22 IBM DataStage) → AWS Glue, PySpark, Lambda, S3, Redshift; **50% nightly load cut (7:30 AM → 3:00 AM)**; Kafka CDC + HIPAA/HITRUST compliance & dual-run parity validation |
-| **Data Engineer** | **Akkodis (Herc Rentals Inc.)** *(Florida, USA)* | Nov 2024 – Sep 2025 | Kinesis + Databricks Structured Streaming & Auto Loader/DLT over **50,000+ fleet units**; **25–30% daily batch cut** & **30–40% rerun effort cut**; resolved null `equipment_id` Spark skew (45 min → <2 min) |
-| **Data Engineer** | **Quess Corp (Blue Yonder India Pvt Ltd.)** | June 2022 – July 2023 | Async FastAPI + SQLAlchemy ERP ingestion into ADLS Gen2; Azure Databricks PySpark (**25–30% batch cut**); Azure → GCP/GCS Lakehouse & Pub/Sub replatforming; Snowflake/Exasol tuning |
-| **Data Engineer** | **Trigent Software (Accenture Solutions Pvt Ltd.)** | Jan 2020 – June 2022 | Ab Initio → AWS S3/Glue/Redshift modernization; Spark UI diagnostics, salting, AQE & broadcast joins cutting financial pipeline runtime **35–40%** |
-| **ETL Developer** | **Experis IT (Thomson Reuters)** | June 2017 – Sep 2019 | SQL Server → AWS S3 extraction via Sqoop/EMR; Glue & PySpark pipelines feeding Redshift and Athena |
-
----
-
 ### 🌐 Live Production Ecosystem & Project Proofs
 
 - **Portfolio & AI Assistant** — **[sriomkar.com](https://sriomkar.com)** ([`Sri1513/portfolio`](https://github.com/Sri1513/portfolio))
