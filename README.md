@@ -1,6 +1,9 @@
 # Sri Omkar D — Senior Data Engineer who ships AI systems
 
-Currently **Data Engineer @ Optum** *(Oct 2025 – Present · Florida, USA)* with **7+ years** building enterprise ETL modernizations, cloud data lakehouses (AWS, Azure, GCP, Databricks, Snowflake), and Model Context Protocol (MCP) & LLM agent systems behind human review gates.
+7+ years building enterprise ETL modernizations, cloud data lakehouses, and Model Context Protocol (MCP) & LLM agent systems behind human review gates.
+
+
+📫 **[Portfolio (sriomkar.com)](https://sriomkar.com)** · **[Jobs Dashboard (jobs.sriomkar.com)](https://jobs.sriomkar.com)** · **[LLM Gateway (llm.sriomkar.com)](https://llm.sriomkar.com)** · **[LinkedIn](https://www.linkedin.com/in/sri-omkar-58r4r4r8)** · **[Email](mailto:sri.omkar.d@gmail.com)**
 
 ---
 
@@ -51,5 +54,3 @@ Currently **Data Engineer @ Optum** *(Oct 2025 – Present · Florida, USA)* wit
 - **Education:** M.S. in Information Technology Management (California Baptist University, 2024) · B.Tech in Computer Science & Engineering (JNTU-K, 2017)
 
 ---
-
-📫 **[Portfolio (sriomkar.com)](https://sriomkar.com)** · **[Jobs Dashboard (jobs.sriomkar.com)](https://jobs.sriomkar.com)** · **[LLM Gateway (llm.sriomkar.com)](https://llm.sriomkar.com)** · **[LinkedIn](https://www.linkedin.com/in/sri-omkar-58r4r4r8)** · **[Email](mailto:sri.omkar.d@gmail.com)**
