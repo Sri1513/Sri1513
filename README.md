@@ -3,7 +3,7 @@
 7+ years building enterprise ETL modernizations, cloud data lakehouses, and Model Context Protocol (MCP) & LLM agent systems behind human review gates.
 
 
-📫 **[Portfolio (sriomkar.com)](https://sriomkar.com)** · **[Jobs Dashboard (jobs.sriomkar.com)](https://jobs.sriomkar.com)** · **[LLM Gateway (llm.sriomkar.com)](https://llm.sriomkar.com)** · **[LinkedIn](https://www.linkedin.com/in/sri-omkar-58r4r4r8)** · **[Email](mailto:sri.omkar.d@gmail.com)**
+<a href="https://sriomkar.com"><img src="https://img.shields.io/badge/Portfolio-0891B2?style=flat" height="16" alt="Portfolio" /></a> <a href="https://www.linkedin.com/in/sri-omkar-58r4r4r8"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat" height="16" alt="LinkedIn" /></a> <a href="mailto:sri.omkar.d@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat" height="16" alt="Email" /></a>
 
 ---
 
@@ -42,3 +42,13 @@
 - **Education:** M.S. in Information Technology Management (California Baptist University, 2024) · B.Tech in Computer Science & Engineering (JNTU-K, 2017)
 
 ---
+
+## Full Profile, Work History & Connect
+
+For full employment history, architectural case studies, and interactive Q&A, visit my portfolio or LinkedIn:
+
+- 🌐 **Portfolio:** [https://sriomkar.com](https://sriomkar.com)
+- 💼 **LinkedIn:** [https://www.linkedin.com/in/sri-omkar-58r4r4r8](https://www.linkedin.com/in/sri-omkar-58r4r4r8)
+- 🧭 **Jobs Intelligence Dashboard:** [https://jobs.sriomkar.com](https://jobs.sriomkar.com)
+- 🤖 **Self-Hosted LLM Gateway:** [https://llm.sriomkar.com](https://llm.sriomkar.com)
+- 📫 **Email:** [sri.omkar.d@gmail.com](mailto:sri.omkar.d@gmail.com)
